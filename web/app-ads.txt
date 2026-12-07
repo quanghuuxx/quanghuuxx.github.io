@@ -750,3 +750,4 @@ smartadserver.com, 4721, RESELLER
 qntv.io, 10050326, RESELLER
 shinka.io, 1000061, RESELLER
 pubx.ai, 45942929018065, RESELLER
+google.com, pub-2011893935058271, DIRECT, f08c47fec0942fa0
